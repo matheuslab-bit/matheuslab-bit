@@ -1,6 +1,6 @@
 # Matheus Silva
 
-**Infraestrutura e Telecom** · Windows Server, Redes e VoIP · Google Cloud
+**Infraestrutura, Telecom e Segurança** · Windows Server, Redes e VoIP · Google Cloud · Blue Team
 
 Há 12 anos mantenho servidores, redes e telefonia funcionando em produção. Administrei o Active Directory de um contact center com cerca de 2.000 posições de atendimento e hoje, como analista N2 de telecom e VoIP, resolvo cerca de 500 chamados por mês, sempre indo até a causa raiz.
 
@@ -17,6 +17,12 @@ Aqui ficam os meus laboratórios: ambientes montados do zero, automatizados, ver
 ---
 
 ## Projetos
+
+### 🛡️ [soc-blue-team-labs](https://github.com/matheuslab-bit/soc-blue-team-labs)
+
+Um SOC em miniatura no Hyper-V: Windows com Sysmon e Linux enviando logs para o Wazuh, regras de detecção próprias e cada caso investigado fechado com relatório de incidente, linha do tempo e mapeamento MITRE ATT&CK.
+
+`Wazuh (SIEM)` `Sysmon` `Windows Event Log` `Regras de detecção` `MITRE ATT&CK` `Triagem de alertas` `Resposta a incidentes`
 
 ### 🏢 [microsoft-infra-labs](https://github.com/matheuslab-bit/microsoft-infra-labs)
 
@@ -62,6 +68,7 @@ O ambiente Microsoft de uma empresa, montado do zero no Hyper-V em 10 labs e aut
 - Google Cloud **Associate Cloud Engineer (ACE)** e **ITIL 4 Foundation**
 - Rastreabilidade e auditoria: horário sincronizado, política de auditoria e revisão de acessos
 - Execução dos labs Microsoft no Hyper-V, com as evidências de cada um
+- Blue Team: detecção e investigação de incidentes no Wazuh, um caso por vez no [soc-blue-team-labs](https://github.com/matheuslab-bit/soc-blue-team-labs)
 
 ---
 
