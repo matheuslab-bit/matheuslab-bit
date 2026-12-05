@@ -6,13 +6,26 @@ For 12 years I have kept servers, networks and phone systems running in producti
 
 This is where my labs live: environments built from scratch, automated, versioned in Git and tested. What has already been run is kept separate from what is still only code.
 
-[LinkedIn](https://linkedin.com/in/matheus-s-ti) · [Email](mailto:matheus.silva.gcp@gmail.com) · [Português](README.md)
+[LinkedIn](https://linkedin.com/in/matheus-s-ti) · [Credly](https://www.credly.com/users/matheus-silva.9791122a) · [Email](mailto:matheus.silva.gcp@gmail.com) · [Português](README.md)
 
 ---
 
 | 12 years | ~2,000 | ~500 / month | 17 labs |
 | :---: | :---: | :---: | :---: |
 | in IT, since 2014 | AD seats I managed | Tier 2 telecom and VoIP tickets | Microsoft and Google Cloud |
+
+---
+
+## Certifications
+
+| Certification | Issuer | Date |
+| --- | --- | --- |
+| **NSE 3 Certified in Cybersecurity** (FortiGate 7.6 Operator) | Fortinet | Dec 2026 |
+| **NSE 2 Certified in Cybersecurity** (Introduction to the Next Generation Firewall) | Fortinet | Dec 2026 |
+| **NSE 1 Certified in Cybersecurity** (Cybersecurity and Cloud Fundamentals) | Fortinet | Dec 2026 |
+| **Project Management Fundamentals** (Predictive) | PMI | Dec 2026 |
+
+All verifiable on my [Credly profile](https://www.credly.com/users/matheus-silva.9791122a).
 
 ---
 
@@ -65,6 +78,7 @@ A company's Microsoft environment, built from scratch on Hyper-V across 10 labs 
 
 ## Currently learning
 
+- Fortinet **NSE 4 – FortiOS Administrator**
 - Google Cloud **Associate Cloud Engineer (ACE)** and **ITIL 4 Foundation**
 - Traceability and auditing: time sync, audit policy and access reviews
 - Running the Microsoft labs on Hyper-V and recording the evidence for each one
