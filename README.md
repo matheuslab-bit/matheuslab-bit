@@ -6,13 +6,26 @@ Há 12 anos mantenho servidores, redes e telefonia funcionando em produção. Ad
 
 Aqui ficam os meus laboratórios: ambientes montados do zero, automatizados, versionados no Git e testados. O que já foi executado fica separado do que ainda é só código.
 
-[LinkedIn](https://linkedin.com/in/matheus-s-ti) · [E-mail](mailto:matheus.silva.gcp@gmail.com) · [English](README.en.md)
+[LinkedIn](https://linkedin.com/in/matheus-s-ti) · [Credly](https://www.credly.com/users/matheus-silva.9791122a) · [E-mail](mailto:matheus.silva.gcp@gmail.com) · [English](README.en.md)
 
 ---
 
 | 12 anos | ~2.000 | ~500 / mês | 17 labs |
 | :---: | :---: | :---: | :---: |
 | em TI, desde 2014 | posições no AD que administrei | chamados N2 de telecom e VoIP | Microsoft e Google Cloud |
+
+---
+
+## Certificações
+
+| Certificação | Emissor | Data |
+| --- | --- | --- |
+| **NSE 3 Certified in Cybersecurity** (FortiGate 7.6 Operator) | Fortinet | dez 2026 |
+| **NSE 2 Certified in Cybersecurity** (Introduction to the Next Generation Firewall) | Fortinet | dez 2026 |
+| **NSE 1 Certified in Cybersecurity** (Cybersecurity and Cloud Fundamentals) | Fortinet | dez 2026 |
+| **Fundamentos do Gerenciamento de Projetos** (Predictive) | PMI | dez 2026 |
+
+Todas verificáveis no meu [perfil do Credly](https://www.credly.com/users/matheus-silva.9791122a).
 
 ---
 
@@ -65,6 +78,7 @@ O ambiente Microsoft de uma empresa, montado do zero no Hyper-V em 10 labs e aut
 
 ## Estudando agora
 
+- Fortinet **NSE 4 – FortiOS Administrator**
 - Google Cloud **Associate Cloud Engineer (ACE)** e **ITIL 4 Foundation**
 - Rastreabilidade e auditoria: horário sincronizado, política de auditoria e revisão de acessos
 - Execução dos labs Microsoft no Hyper-V, com as evidências de cada um
