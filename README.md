@@ -23,9 +23,10 @@ Aqui ficam os meus laboratórios: ambientes montados do zero, automatizados, ver
 | **NSE 3 Certified in Cybersecurity** (FortiGate 7.6 Operator) | Fortinet | dez 2026 |
 | **NSE 2 Certified in Cybersecurity** (Introduction to the Next Generation Firewall) | Fortinet | dez 2026 |
 | **NSE 1 Certified in Cybersecurity** (Cybersecurity and Cloud Fundamentals) | Fortinet | dez 2026 |
+| **[Applied Skills: identidades e acesso com Microsoft Entra](https://learn.microsoft.com/api/credentials/share/pt-br/MatheusSilva-9260/B75E14075783E890?sharingId=2BF0BCB306789A2F)** | Microsoft | dez 2026 |
 | **Fundamentos do Gerenciamento de Projetos** (Predictive) | PMI | dez 2026 |
 
-Todas verificáveis no meu [perfil do Credly](https://www.credly.com/users/matheus-silva.9791122a).
+As da Fortinet e do PMI são verificáveis no meu [perfil do Credly](https://www.credly.com/users/matheus-silva.9791122a); a da Microsoft, pelo link na tabela.
 
 ---
 
