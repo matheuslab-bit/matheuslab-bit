@@ -2,31 +2,46 @@
 
 **Infraestrutura, Telecom e Segurança** · Windows Server, Redes e VoIP · Google Cloud · Blue Team
 
-Há 12 anos mantenho servidores, redes e telefonia funcionando em produção. Administrei o Active Directory de um contact center com cerca de 2.000 posições de atendimento e hoje, como analista N2 de telecom e VoIP, resolvo cerca de 500 chamados por mês, sempre indo até a causa raiz.
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-matheus--s--ti-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/matheus-s-ti)
+[![Credly](https://img.shields.io/badge/Credly-certificações-FF6B00?style=flat-square&logo=credly&logoColor=white)](https://www.credly.com/users/matheus-silva.9791122a)
+[![E-mail](https://img.shields.io/badge/E--mail-contato-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:matheus.silva.gcp@gmail.com)
+[![English](https://img.shields.io/badge/README-English-555555?style=flat-square)](README.en.md)
 
-Aqui ficam os meus laboratórios: ambientes montados do zero, automatizados, versionados no Git e testados. O que já foi executado fica separado do que ainda é só código.
+Trabalho com TI desde 2014, mantendo servidores, redes e telefonia em produção. Administrei o Active Directory de um contact center com cerca de 2.000 estações de trabalho e hoje atuo como analista N2 de telecom e VoIP, com cerca de 500 chamados por mês.
 
-[LinkedIn](https://linkedin.com/in/matheus-s-ti) · [Credly](https://www.credly.com/users/matheus-silva.9791122a) · [E-mail](mailto:matheus.silva.gcp@gmail.com) · [English](README.en.md)
+Neste perfil estão meus laboratórios de infraestrutura, segurança e nuvem, montados do zero e com evidência de execução.
 
 ---
 
 | 12 anos | ~2.000 | ~500 / mês | 17 labs |
 | :---: | :---: | :---: | :---: |
-| em TI, desde 2014 | posições no AD que administrei | chamados N2 de telecom e VoIP | Microsoft e Google Cloud |
+| em TI, desde 2014 | estações de trabalho no AD (contact center) | chamados N2 de telecom e VoIP | Microsoft e Google Cloud |
 
 ---
 
 ## Certificações
 
-| Certificação | Emissor | Data |
-| --- | --- | --- |
-| **NSE 3 Certified in Cybersecurity** (FortiGate 7.6 Operator) | Fortinet | dez 2026 |
-| **NSE 2 Certified in Cybersecurity** (Introduction to the Next Generation Firewall) | Fortinet | dez 2026 |
-| **NSE 1 Certified in Cybersecurity** (Cybersecurity and Cloud Fundamentals) | Fortinet | dez 2026 |
-| **[Applied Skills: identidades e acesso com Microsoft Entra](https://learn.microsoft.com/api/credentials/share/pt-br/MatheusSilva-9260/B75E14075783E890?sharingId=2BF0BCB306789A2F)** | Microsoft | dez 2026 |
-| **Fundamentos do Gerenciamento de Projetos** (Predictive) | PMI | dez 2026 |
+<p align="center">
+  <a href="https://www.credly.com/badges/d7a18f9a-feba-4501-8497-ea1139e4c540/public_url"><img src="https://images.credly.com/images/7ca06297-1543-4ed2-b9fc-7f0af8635700/blob" width="100" alt="Fortinet NSE 3" title="Fortinet NSE 3"></a>
+  <a href="https://www.credly.com/badges/c3e1afaf-12c9-42da-96c3-9af8376e771e/public_url"><img src="https://images.credly.com/images/453a3ef3-b400-4840-91b1-2f1f5157e015/blob" width="100" alt="FortiGate 7.6 Operator" title="FortiGate 7.6 Operator"></a>
+  <a href="https://www.credly.com/badges/731c2073-637e-4058-bad1-660351be848d/public_url"><img src="https://images.credly.com/images/a30952f3-f354-4233-b02a-690ffe95d190/blob" width="100" alt="Fortinet NSE 2" title="Fortinet NSE 2"></a>
+  <a href="https://www.credly.com/badges/5aa06903-7ab5-4eba-bcde-f6eb7dfcbe8a/public_url"><img src="https://images.credly.com/images/4fc5467f-f84d-43e6-b823-13b6be3e80f6/blob" width="100" alt="Introduction to the Next Generation Firewall" title="Introduction to the Next Generation Firewall"></a>
+  <a href="https://www.credly.com/badges/fa65633c-3712-45e4-a09b-f343c6ad8e16/public_url"><img src="https://images.credly.com/images/0dc7965b-8507-4312-9c12-1add6c50fa49/blob" width="100" alt="Fortinet NSE 1" title="Fortinet NSE 1"></a>
+  <a href="https://www.credly.com/badges/f7c92404-5bda-463d-a33c-ae4c5fc6f559/public_url"><img src="https://images.credly.com/images/86f2702d-4c21-4d3a-af71-f581a9e62e12/blob" width="100" alt="Cybersecurity and Cloud Fundamentals" title="Cybersecurity and Cloud Fundamentals"></a>
+  <a href="https://www.credly.com/badges/7e325f73-821e-4aa7-880e-a520a6428fed/public_url"><img src="https://images.credly.com/images/d9e8d66f-bd2d-4776-98d9-8be75d83f393/image.png" width="100" alt="PMI Project Management Fundamentals" title="PMI Project Management Fundamentals"></a>
+</p>
 
-As da Fortinet e do PMI são verificáveis no meu [perfil do Credly](https://www.credly.com/users/matheus-silva.9791122a); a da Microsoft, pelo link na tabela.
+<p align="center">
+  <a href="https://learn.microsoft.com/api/credentials/share/pt-br/MatheusSilva-9260/B75E14075783E890?sharingId=2BF0BCB306789A2F"><img src="https://img.shields.io/badge/Microsoft_Applied_Skills-Microsoft_Entra_ID-0078D4?style=for-the-badge&logo=microsoft&logoColor=white" alt="Microsoft Applied Skills: Microsoft Entra ID"></a>
+</p>
+
+| Emissor | Certificação | Ano |
+| --- | --- | :---: |
+| Fortinet | **NSE 3** · FortiGate 7.6 Operator | 2026 |
+| Fortinet | **NSE 2** · Next Generation Firewall | 2026 |
+| Fortinet | **NSE 1** · Cybersecurity and Cloud Fundamentals | 2026 |
+| Microsoft | **[Applied Skills](https://learn.microsoft.com/api/credentials/share/pt-br/MatheusSilva-9260/B75E14075783E890?sharingId=2BF0BCB306789A2F)** · Identidade e acesso com Microsoft Entra ID | 2026 |
+| PMI | **Project Management Fundamentals** · Predictive | 2026 |
 
 ---
 
@@ -34,19 +49,19 @@ As da Fortinet e do PMI são verificáveis no meu [perfil do Credly](https://www
 
 ### 🛡️ [soc-blue-team-labs](https://github.com/matheuslab-bit/soc-blue-team-labs)
 
-Um SOC em miniatura no Hyper-V: Windows com Sysmon e Linux enviando logs para o Wazuh, regras de detecção próprias e cada caso investigado fechado com relatório de incidente, linha do tempo e mapeamento MITRE ATT&CK.
+SOC em miniatura no Hyper-V: Windows com Sysmon e Linux enviando logs para o Wazuh, regras de detecção próprias e cada caso fechado com relatório de incidente, linha do tempo e mapeamento MITRE ATT&CK.
 
 `Wazuh (SIEM)` `Sysmon` `Windows Event Log` `Regras de detecção` `MITRE ATT&CK` `Triagem de alertas` `Resposta a incidentes`
 
 ### 🏢 [microsoft-infra-labs](https://github.com/matheuslab-bit/microsoft-infra-labs)
 
-O ambiente Microsoft de uma empresa, montado do zero no Hyper-V em 10 labs e automatizado com PowerShell. Traz também os scripts e os runbooks que uso no dia a dia.
+Ambiente Microsoft corporativo montado do zero no Hyper-V em 10 labs, automatizado com PowerShell, com os scripts e runbooks que uso no dia a dia.
 
 `Active Directory` `GPO` `DNS` `DHCP` `Servidor de arquivos` `Backup com restauração testada` `Zabbix` `Grafana` `FortiGate`
 
 ### ☁️ [google-cloud-portfolio](https://github.com/matheuslab-bit/google-cloud-portfolio)
 
-7 labs de Google Cloud com Terraform, implantados no meu próprio projeto e com o teste de cada um registrado.
+7 labs de Google Cloud provisionados com Terraform no meu próprio projeto, cada um com teste documentado.
 
 `VPC` `VM privada via IAP` `State remoto` `Alertas e orçamento` `Cloud Run` `CI sem chave guardada` `Cloud NAT`
 
@@ -54,11 +69,13 @@ O ambiente Microsoft de uma empresa, montado do zero no Hyper-V em 10 labs e aut
 
 ## Como eu trabalho
 
-- **Se a tarefa se repete, vira script.** Se muda o ambiente, fica versionada no Git.
-- **Backup só vale com teste de restauração.**
-- **Toda mudança tem plano de volta** e um runbook para quem vier depois.
-- **O chamado termina na causa raiz,** não no sintoma.
-- **"Feito" quer dizer "com prova":** nos labs, o que está marcado como executado tem evidência.
+| | |
+| --- | --- |
+| ⚙️ **Automação** | Tarefa repetitiva vira script. Configurações ficam documentadas, com histórico de cada alteração. |
+| 💾 **Backup testado** | Backup só conta depois de uma restauração bem-sucedida. |
+| ↩️ **Mudança segura** | Toda alteração tem plano de rollback e documentação para quem assumir depois. |
+| 🔍 **Causa raiz** | Chamado fecha quando o problema é resolvido na origem, não quando o sintoma some. |
+| ✅ **Evidência** | Nos labs, cada etapa concluída tem registro: print, log ou saída de comando. |
 
 ---
 
@@ -80,8 +97,9 @@ O ambiente Microsoft de uma empresa, montado do zero no Hyper-V em 10 labs e aut
 ## Estudando agora
 
 - Fortinet **NSE 4 – FortiOS Administrator**
+- Microsoft Applied Skills **Defend against cyberthreats with Microsoft Defender XDR**
 - Google Cloud **Associate Cloud Engineer (ACE)** e **ITIL 4 Foundation**
-- Rastreabilidade e auditoria: horário sincronizado, política de auditoria e revisão de acessos
+- Auditoria no Windows Server: sincronização de horário, política de auditoria e revisão de acessos
 - Execução dos labs Microsoft no Hyper-V, com as evidências de cada um
 - Blue Team: detecção e investigação de incidentes no Wazuh, um caso por vez no [soc-blue-team-labs](https://github.com/matheuslab-bit/soc-blue-team-labs)
 
