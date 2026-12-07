@@ -1,6 +1,6 @@
 # Matheus Silva
 
-**Infraestrutura, Telecom e Segurança** · Windows Server, Redes e VoIP · Google Cloud · Blue Team
+**Infraestrutura, Segurança e Telecom** · SIEM e Fortinet · Active Directory · Google Cloud · IA aplicada
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-matheus--s--ti-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/matheus-s-ti)
 [![Credly](https://img.shields.io/badge/Credly-certificações-FF6B00?style=flat-square&logo=credly&logoColor=white)](https://www.credly.com/users/matheus-silva.9791122a)
@@ -9,13 +9,94 @@
 
 Trabalho com TI desde 2014, mantendo servidores, redes e telefonia em produção. Administrei o Active Directory de um contact center com cerca de 2.000 estações de trabalho e hoje atuo como analista N2 de telecom e VoIP, com cerca de 500 chamados por mês.
 
-Neste perfil estão meus laboratórios de infraestrutura, segurança e nuvem, montados do zero e com evidência de execução.
+Além dos chamados, criei as ferramentas que o NOC usa no dia a dia: alertas no WhatsApp, base de conhecimento com analisador de logs, um softphone de testes e o servidor que roda tudo isso. Abaixo estão esses projetos e os meus laboratórios de infraestrutura, segurança e nuvem.
 
 ---
 
-| 12 anos | ~2.000 | ~500 / mês | 17 labs |
-| :---: | :---: | :---: | :---: |
-| em TI, desde 2014 | estações de trabalho no AD (contact center) | chamados N2 de telecom e VoIP | Microsoft e Google Cloud |
+| 12 anos | ~2.000 | ~500 / mês | 4 ferramentas | 17 labs |
+| :---: | :---: | :---: | :---: | :---: |
+| em TI, desde 2014 | estações de trabalho no AD (contact center) | chamados N2 de telecom e VoIP | criadas para o NOC | Microsoft e Google Cloud |
+
+---
+
+## Projetos na operação
+
+Ferramentas que criei do zero para o NOC da operadora de telecom onde trabalho. O código é interno; aqui fica o que cada uma entrega.
+
+### Alertas do NOC no WhatsApp
+
+> **Resultado:** a equipe fica sabendo de uma queda de interconexão no celular, na hora, sem precisar estar olhando o painel.
+
+- Liguei os alertas do Grafana a um webhook em Python que envia as mensagens pela Evolution API
+- O retorno de cada chamado vai direto no privado de quem o abriu
+- Deduplicação para o mesmo alerta não chegar duas vezes; nada exposto à internet
+
+`Grafana` `Python` `Webhook` `Docker` `Evolution API` `Debian`
+
+### Base de conhecimento e analisador de logs
+
+> **Resultado:** casos, procedimentos e avisos da equipe num só lugar, e um analisador que separa o que o log mostra do que é hipótese de diagnóstico.
+
+- Aplicação web em Python (Starlette) com SQLite, acessível só pela rede da empresa
+- Coberta por 76 testes automatizados
+
+`Python` `Starlette` `JavaScript` `SQLite` `Testes automatizados` `Debian 12`
+
+### NOC Phone
+
+> **Resultado:** testes de chamada e de qualidade de áudio feitos direto no softphone, sem depender de captura manual de pacotes.
+
+- Softphone desktop escrito do zero em C++17 com Qt 6 e PJSIP
+- Gráficos de jitter e perda de pacote; build portátil para Windows
+
+`C++17` `Qt 6` `PJSIP` `Git`
+
+### Servidor Linux das automações
+
+> **Resultado:** uma base única e segura onde rodam as ferramentas acima.
+
+- Debian 12 com os serviços em contêineres Docker
+- Firewall com regras por IP e porta, administração por SSH e nada publicado fora da rede da empresa
+
+`Debian 12` `Docker` `Firewall` `SSH`
+
+---
+
+## Laboratórios e projetos pessoais
+
+Montados do zero no meu próprio ambiente, cada um com evidência de execução.
+
+### [soc-blue-team-labs](https://github.com/matheuslab-bit/soc-blue-team-labs)
+
+> **Destaque:** cada caso investigado é fechado com relatório de incidente, linha do tempo e mapeamento MITRE ATT&CK, como num SOC de verdade.
+
+SOC em miniatura no Hyper-V: Windows com Sysmon e Linux enviando logs para o Wazuh, com regras de detecção próprias.
+
+`Wazuh (SIEM)` `Sysmon` `Windows Event Log` `Regras de detecção` `MITRE ATT&CK` `Triagem de alertas` `Resposta a incidentes`
+
+### [microsoft-infra-labs](https://github.com/matheuslab-bit/microsoft-infra-labs)
+
+> **Destaque:** um ambiente Microsoft corporativo inteiro em 10 labs, automatizado com PowerShell.
+
+Active Directory, GPO, servidor de arquivos, backup com restauração testada, monitoramento e segmentação com FortiGate, com os scripts e runbooks que uso no dia a dia.
+
+`Active Directory` `GPO` `DNS` `DHCP` `Servidor de arquivos` `Backup com restauração testada` `Zabbix` `Grafana` `FortiGate`
+
+### [google-cloud-portfolio](https://github.com/matheuslab-bit/google-cloud-portfolio)
+
+> **Destaque:** 7 labs provisionados com Terraform, com VM sem IP público e CI sem chave guardada.
+
+Cada lab foi aplicado no meu próprio projeto do Google Cloud e tem teste documentado.
+
+`VPC` `VM privada via IAP` `State remoto` `Alertas e orçamento` `Cloud Run` `CI sem chave guardada` `Cloud NAT`
+
+### Laboratório de IA local
+
+> **Destaque:** um LLM rodando offline no meu computador, ligado a um agente que executa tarefas.
+
+Gemma 4 servido pelo LM Studio e conectado ao agente OpenClaw, que lê arquivos, executa comandos e automatiza tarefas. Também testei modelos maiores com llama.cpp para entender até onde o meu hardware aguenta.
+
+`LLM local` `Gemma 4` `LM Studio` `llama.cpp` `OpenClaw` `n8n self-hosted`
 
 ---
 
@@ -45,74 +126,16 @@ Neste perfil estão meus laboratórios de infraestrutura, segurança e nuvem, mo
 
 ---
 
-## Laboratórios e projetos pessoais
-
-### 🛡️ [soc-blue-team-labs](https://github.com/matheuslab-bit/soc-blue-team-labs)
-
-SOC em miniatura no Hyper-V: Windows com Sysmon e Linux enviando logs para o Wazuh, regras de detecção próprias e cada caso fechado com relatório de incidente, linha do tempo e mapeamento MITRE ATT&CK.
-
-`Wazuh (SIEM)` `Sysmon` `Windows Event Log` `Regras de detecção` `MITRE ATT&CK` `Triagem de alertas` `Resposta a incidentes`
-
-### 🏢 [microsoft-infra-labs](https://github.com/matheuslab-bit/microsoft-infra-labs)
-
-Ambiente Microsoft corporativo montado do zero no Hyper-V em 10 labs, automatizado com PowerShell, com os scripts e runbooks que uso no dia a dia.
-
-`Active Directory` `GPO` `DNS` `DHCP` `Servidor de arquivos` `Backup com restauração testada` `Zabbix` `Grafana` `FortiGate`
-
-### ☁️ [google-cloud-portfolio](https://github.com/matheuslab-bit/google-cloud-portfolio)
-
-7 labs de Google Cloud provisionados com Terraform no meu próprio projeto, cada um com teste documentado.
-
-`VPC` `VM privada via IAP` `State remoto` `Alertas e orçamento` `Cloud Run` `CI sem chave guardada` `Cloud NAT`
-
-### 🤖 Laboratório de IA local
-
-Um LLM de pesos abertos (Gemma 4) rodando offline no meu computador pelo LM Studio, ligado ao agente OpenClaw, que lê arquivos, executa comandos e automatiza tarefas. Também testei modelos maiores com llama.cpp para entender até onde o meu hardware aguenta.
-
-`LLM local` `Gemma 4` `LM Studio` `llama.cpp` `OpenClaw` `n8n self-hosted`
-
----
-
-## Projetos na operação
-
-Ferramentas que criei para o NOC de uma operadora de telecom, onde trabalho hoje. O código é interno, então aqui fica só o que cada uma resolve.
-
-### 📣 Alertas do NOC no WhatsApp
-
-Os alertas do Grafana (queda de interconexão e retorno de chamados) chegam no WhatsApp da equipe em tempo real, e o aviso de retorno vai direto para quem abriu o chamado. Tem deduplicação, para o mesmo alerta não chegar duas vezes, e roda sem exposição pública.
-
-`Grafana` `Python` `Webhook` `Docker` `Evolution API` `Debian`
-
-### 📚 Base de conhecimento e analisador de logs (em andamento)
-
-Aplicação web para a equipe reunir casos e procedimentos, com avisos internos e um analisador de logs que separa o que o log mostra do que é hipótese de diagnóstico. Tem 76 testes automatizados e roda só na rede da empresa.
-
-`Python (Starlette)` `JavaScript` `SQLite` `Testes automatizados` `Debian 12`
-
-### ☎️ NOC Phone
-
-Softphone desktop feito do zero para testar chamadas e qualidade de áudio sem depender de captura manual. Já mostra gráficos de jitter e perda de pacote e tem build portátil para Windows.
-
-`C++17` `Qt 6` `PJSIP` `Git`
-
-### 🖥️ Servidor Linux das automações
-
-Servidor Debian 12 que hospeda as ferramentas acima: serviços em contêineres, firewall com regras por IP e porta, acesso administrativo por SSH e nada publicado fora da rede da empresa.
-
-`Debian 12` `Docker` `Firewall` `SSH`
-
----
-
 ## Como eu trabalho
 
 | | |
 | --- | --- |
-| ⚙️ **Automação** | Tarefa repetitiva vira script. Configurações ficam documentadas, com histórico de cada alteração. |
-| 💾 **Backup testado** | Backup só conta depois de uma restauração bem-sucedida. |
-| ↩️ **Mudança segura** | Toda alteração tem plano de rollback e documentação para quem assumir depois. |
-| 🔍 **Causa raiz** | Chamado fecha quando o problema é resolvido na origem, não quando o sintoma some. |
-| ✅ **Evidência** | Nos labs, cada etapa concluída tem registro: print, log ou saída de comando. |
-| 🤖 **IA como apoio** | Uso assistentes de IA para acelerar código e documentação. Arquitetura, testes e validação ficam comigo. |
+| **Automação** | Tarefa repetitiva vira script. Configurações ficam documentadas, com histórico de cada alteração. |
+| **Backup testado** | Backup só conta depois de uma restauração bem-sucedida. |
+| **Mudança segura** | Toda alteração tem plano de rollback e documentação para quem assumir depois. |
+| **Causa raiz** | Chamado fecha quando o problema é resolvido na origem, não quando o sintoma some. |
+| **Evidência** | Nos labs, cada etapa concluída tem registro: print, log ou saída de comando. |
+| **IA como apoio** | Uso assistentes de IA para acelerar código e documentação. Arquitetura, testes e validação ficam comigo. |
 
 ---
 

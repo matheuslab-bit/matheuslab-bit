@@ -1,6 +1,6 @@
 # Matheus Silva
 
-**Infrastructure, Telecom and Security** · Windows Server, Networking and VoIP · Google Cloud · Blue Team
+**Infrastructure, Security and Telecom** · SIEM and Fortinet · Active Directory · Google Cloud · Applied AI
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-matheus--s--ti-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/matheus-s-ti)
 [![Credly](https://img.shields.io/badge/Credly-certifications-FF6B00?style=flat-square&logo=credly&logoColor=white)](https://www.credly.com/users/matheus-silva.9791122a)
@@ -9,13 +9,94 @@
 
 I have worked in IT since 2014, keeping servers, networks and phone systems running in production. I managed Active Directory for a contact center with about 2,000 workstations, and today I work as a Tier 2 telecom and VoIP analyst, handling about 500 tickets a month.
 
-This profile holds my infrastructure, security and cloud labs, built from scratch and backed by evidence of every run.
+Beyond the tickets, I built the tools the NOC uses every day: WhatsApp alerts, a knowledge base with a log analyzer, a test softphone and the server that runs it all. Below are those projects and my infrastructure, security and cloud labs.
 
 ---
 
-| 12 years | ~2,000 | ~500 / month | 17 labs |
-| :---: | :---: | :---: | :---: |
-| in IT, since 2014 | workstations in AD (contact center) | Tier 2 telecom and VoIP tickets | Microsoft and Google Cloud |
+| 12 years | ~2,000 | ~500 / month | 4 tools | 17 labs |
+| :---: | :---: | :---: | :---: | :---: |
+| in IT, since 2014 | workstations in AD (contact center) | Tier 2 telecom and VoIP tickets | built for the NOC | Microsoft and Google Cloud |
+
+---
+
+## Work projects
+
+Tools I built from scratch for the NOC of the telecom carrier where I work. The code is internal; this section covers what each one delivers.
+
+### NOC alerts on WhatsApp
+
+> **Result:** the team learns about an interconnection outage on their phones right away, without watching the dashboard.
+
+- Wired Grafana alerts to a Python webhook that sends messages through the Evolution API
+- Each ticket follow-up goes straight to whoever opened it
+- Deduplicated, so the same alert never arrives twice; nothing exposed to the internet
+
+`Grafana` `Python` `Webhook` `Docker` `Evolution API` `Debian`
+
+### Knowledge base and log analyzer
+
+> **Result:** the team's cases, procedures and notices in one place, plus an analyzer that separates what the log shows from diagnostic guesses.
+
+- Web app in Python (Starlette) with SQLite, reachable only from the company network
+- Covered by 76 automated tests
+
+`Python` `Starlette` `JavaScript` `SQLite` `Automated tests` `Debian 12`
+
+### NOC Phone
+
+> **Result:** call and audio-quality tests run straight from the softphone, without manual packet captures.
+
+- Desktop softphone written from scratch in C++17 with Qt 6 and PJSIP
+- Jitter and packet-loss charts; portable Windows build
+
+`C++17` `Qt 6` `PJSIP` `Git`
+
+### Automation Linux server
+
+> **Result:** a single, locked-down home for the tools above.
+
+- Debian 12 with services in Docker containers
+- Firewall with IP and port rules, SSH for admin access, nothing published outside the company network
+
+`Debian 12` `Docker` `Firewall` `SSH`
+
+---
+
+## Labs and personal projects
+
+Built from scratch in my own environment, each backed by evidence of every run.
+
+### [soc-blue-team-labs](https://github.com/matheuslab-bit/soc-blue-team-labs)
+
+> **Highlight:** every investigated case is closed with an incident report, timeline and MITRE ATT&CK mapping, like a real SOC.
+
+A miniature SOC on Hyper-V: Windows with Sysmon and Linux shipping logs to Wazuh, with custom detection rules.
+
+`Wazuh (SIEM)` `Sysmon` `Windows Event Log` `Detection rules` `MITRE ATT&CK` `Alert triage` `Incident response`
+
+### [microsoft-infra-labs](https://github.com/matheuslab-bit/microsoft-infra-labs)
+
+> **Highlight:** a whole corporate Microsoft environment across 10 labs, automated with PowerShell.
+
+Active Directory, Group Policy, file server, backups with tested restores, monitoring and FortiGate segmentation, plus the scripts and runbooks I use day to day.
+
+`Active Directory` `Group Policy` `DNS` `DHCP` `File server` `Backups with tested restores` `Zabbix` `Grafana` `FortiGate`
+
+### [google-cloud-portfolio](https://github.com/matheuslab-bit/google-cloud-portfolio)
+
+> **Highlight:** 7 labs provisioned with Terraform, including a VM with no public IP and keyless CI.
+
+Each lab was applied to my own Google Cloud project and has a documented test.
+
+`VPC` `Private VM via IAP` `Remote state` `Alerts and budget` `Cloud Run` `Keyless CI` `Cloud NAT`
+
+### Local AI lab
+
+> **Highlight:** an LLM running offline on my own computer, wired to an agent that gets tasks done.
+
+Gemma 4 served by LM Studio and connected to the OpenClaw agent, which reads files, runs commands and automates tasks. I also tried larger models with llama.cpp to see where my hardware tops out.
+
+`Local LLM` `Gemma 4` `LM Studio` `llama.cpp` `OpenClaw` `Self-hosted n8n`
 
 ---
 
@@ -45,74 +126,16 @@ This profile holds my infrastructure, security and cloud labs, built from scratc
 
 ---
 
-## Labs and personal projects
-
-### 🛡️ [soc-blue-team-labs](https://github.com/matheuslab-bit/soc-blue-team-labs)
-
-A miniature SOC on Hyper-V: Windows with Sysmon and Linux shipping logs to Wazuh, custom detection rules, and every case closed with an incident report, timeline and MITRE ATT&CK mapping.
-
-`Wazuh (SIEM)` `Sysmon` `Windows Event Log` `Detection rules` `MITRE ATT&CK` `Alert triage` `Incident response`
-
-### 🏢 [microsoft-infra-labs](https://github.com/matheuslab-bit/microsoft-infra-labs)
-
-A corporate Microsoft environment built from scratch on Hyper-V across 10 labs, automated with PowerShell, plus the scripts and runbooks I use day to day.
-
-`Active Directory` `Group Policy` `DNS` `DHCP` `File server` `Backups with tested restores` `Zabbix` `Grafana` `FortiGate`
-
-### ☁️ [google-cloud-portfolio](https://github.com/matheuslab-bit/google-cloud-portfolio)
-
-7 Google Cloud labs provisioned with Terraform on my own project, each with a documented test.
-
-`VPC` `Private VM via IAP` `Remote state` `Alerts and budget` `Cloud Run` `Keyless CI` `Cloud NAT`
-
-### 🤖 Local AI lab
-
-An open-weights LLM (Gemma 4) running offline on my own computer through LM Studio, wired to the OpenClaw agent, which reads files, runs commands and automates tasks. I also tried larger models with llama.cpp to see where my hardware tops out.
-
-`Local LLM` `Gemma 4` `LM Studio` `llama.cpp` `OpenClaw` `Self-hosted n8n`
-
----
-
-## Work projects
-
-Tools I built for the NOC of the telecom carrier where I work today. The code is internal, so this section covers what each one solves.
-
-### 📣 NOC alerts on WhatsApp
-
-Grafana alerts (interconnection outages and ticket follow-ups) reach the team on WhatsApp in real time, and follow-ups go straight to whoever opened the ticket. Alerts are deduplicated, and nothing is exposed to the internet.
-
-`Grafana` `Python` `Webhook` `Docker` `Evolution API` `Debian`
-
-### 📚 Knowledge base and log analyzer (in progress)
-
-A web app where the team keeps cases and procedures, with internal notices and a log analyzer that separates what the log shows from diagnostic guesses. It has 76 automated tests and is reachable only from the company network.
-
-`Python (Starlette)` `JavaScript` `SQLite` `Automated tests` `Debian 12`
-
-### ☎️ NOC Phone
-
-A desktop softphone built from scratch to test calls and audio quality without manual packet captures. It already charts jitter and packet loss and ships as a portable Windows build.
-
-`C++17` `Qt 6` `PJSIP` `Git`
-
-### 🖥️ Automation Linux server
-
-The Debian 12 server that hosts the tools above: containerized services, a firewall with IP and port rules, SSH for admin access, and nothing published outside the company network.
-
-`Debian 12` `Docker` `Firewall` `SSH`
-
----
-
 ## How I work
 
 | | |
 | --- | --- |
-| ⚙️ **Automation** | Repetitive tasks become scripts. Configurations are documented, with a history of every change. |
-| 💾 **Tested backups** | A backup only counts after a successful restore. |
-| ↩️ **Safe changes** | Every change has a rollback plan and documentation for whoever takes over. |
-| 🔍 **Root cause** | A ticket closes when the problem is fixed at the source, not when the symptom goes away. |
-| ✅ **Evidence** | In my labs, every completed step is recorded: screenshot, log or command output. |
-| 🤖 **AI as a helper** | I use AI assistants to speed up code and docs. Architecture, testing and validation stay with me. |
+| **Automation** | Repetitive tasks become scripts. Configurations are documented, with a history of every change. |
+| **Tested backups** | A backup only counts after a successful restore. |
+| **Safe changes** | Every change has a rollback plan and documentation for whoever takes over. |
+| **Root cause** | A ticket closes when the problem is fixed at the source, not when the symptom goes away. |
+| **Evidence** | In my labs, every completed step is recorded: screenshot, log or command output. |
+| **AI as a helper** | I use AI assistants to speed up code and docs. Architecture, testing and validation stay with me. |
 
 ---
 
