@@ -45,7 +45,7 @@ Neste perfil estão meus laboratórios de infraestrutura, segurança e nuvem, mo
 
 ---
 
-## Projetos
+## Laboratórios e projetos pessoais
 
 ### 🛡️ [soc-blue-team-labs](https://github.com/matheuslab-bit/soc-blue-team-labs)
 
@@ -70,6 +70,36 @@ Ambiente Microsoft corporativo montado do zero no Hyper-V em 10 labs, automatiza
 Um LLM de pesos abertos (Gemma 4) rodando offline no meu computador pelo LM Studio, ligado ao agente OpenClaw, que lê arquivos, executa comandos e automatiza tarefas. Também testei modelos maiores com llama.cpp para entender até onde o meu hardware aguenta.
 
 `LLM local` `Gemma 4` `LM Studio` `llama.cpp` `OpenClaw` `n8n self-hosted`
+
+---
+
+## Projetos na operação
+
+Ferramentas que criei para o NOC de uma operadora de telecom, onde trabalho hoje. O código é interno, então aqui fica só o que cada uma resolve.
+
+### 📣 Alertas do NOC no WhatsApp
+
+Os alertas do Grafana (queda de interconexão e retorno de chamados) chegam no WhatsApp da equipe em tempo real, e o aviso de retorno vai direto para quem abriu o chamado. Tem deduplicação, para o mesmo alerta não chegar duas vezes, e roda sem exposição pública.
+
+`Grafana` `Python` `Webhook` `Docker` `Evolution API` `Debian`
+
+### 📚 Base de conhecimento e analisador de logs (em andamento)
+
+Aplicação web para a equipe reunir casos e procedimentos, com avisos internos e um analisador de logs que separa o que o log mostra do que é hipótese de diagnóstico. Tem 76 testes automatizados e roda só na rede da empresa.
+
+`Python (Starlette)` `JavaScript` `SQLite` `Testes automatizados` `Debian 12`
+
+### ☎️ NOC Phone
+
+Softphone desktop feito do zero para testar chamadas e qualidade de áudio sem depender de captura manual. Já mostra gráficos de jitter e perda de pacote e tem build portátil para Windows.
+
+`C++17` `Qt 6` `PJSIP` `Git`
+
+### 🖥️ Servidor Linux das automações
+
+Servidor Debian 12 que hospeda as ferramentas acima: serviços em contêineres, firewall com regras por IP e porta, acesso administrativo por SSH e nada publicado fora da rede da empresa.
+
+`Debian 12` `Docker` `Firewall` `SSH`
 
 ---
 

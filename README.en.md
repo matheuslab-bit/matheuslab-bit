@@ -45,7 +45,7 @@ This profile holds my infrastructure, security and cloud labs, built from scratc
 
 ---
 
-## Projects
+## Labs and personal projects
 
 ### 🛡️ [soc-blue-team-labs](https://github.com/matheuslab-bit/soc-blue-team-labs)
 
@@ -70,6 +70,36 @@ A corporate Microsoft environment built from scratch on Hyper-V across 10 labs, 
 An open-weights LLM (Gemma 4) running offline on my own computer through LM Studio, wired to the OpenClaw agent, which reads files, runs commands and automates tasks. I also tried larger models with llama.cpp to see where my hardware tops out.
 
 `Local LLM` `Gemma 4` `LM Studio` `llama.cpp` `OpenClaw` `Self-hosted n8n`
+
+---
+
+## Work projects
+
+Tools I built for the NOC of the telecom carrier where I work today. The code is internal, so this section covers what each one solves.
+
+### 📣 NOC alerts on WhatsApp
+
+Grafana alerts (interconnection outages and ticket follow-ups) reach the team on WhatsApp in real time, and follow-ups go straight to whoever opened the ticket. Alerts are deduplicated, and nothing is exposed to the internet.
+
+`Grafana` `Python` `Webhook` `Docker` `Evolution API` `Debian`
+
+### 📚 Knowledge base and log analyzer (in progress)
+
+A web app where the team keeps cases and procedures, with internal notices and a log analyzer that separates what the log shows from diagnostic guesses. It has 76 automated tests and is reachable only from the company network.
+
+`Python (Starlette)` `JavaScript` `SQLite` `Automated tests` `Debian 12`
+
+### ☎️ NOC Phone
+
+A desktop softphone built from scratch to test calls and audio quality without manual packet captures. It already charts jitter and packet loss and ships as a portable Windows build.
+
+`C++17` `Qt 6` `PJSIP` `Git`
+
+### 🖥️ Automation Linux server
+
+The Debian 12 server that hosts the tools above: containerized services, a firewall with IP and port rules, SSH for admin access, and nothing published outside the company network.
+
+`Debian 12` `Docker` `Firewall` `SSH`
 
 ---
 
