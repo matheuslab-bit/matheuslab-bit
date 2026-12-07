@@ -65,6 +65,12 @@ Ambiente Microsoft corporativo montado do zero no Hyper-V em 10 labs, automatiza
 
 `VPC` `VM privada via IAP` `State remoto` `Alertas e orçamento` `Cloud Run` `CI sem chave guardada` `Cloud NAT`
 
+### 🤖 Laboratório de IA local
+
+Um LLM de pesos abertos (Gemma 4) rodando offline no meu computador pelo LM Studio, ligado ao agente OpenClaw, que lê arquivos, executa comandos e automatiza tarefas. Também testei modelos maiores com llama.cpp para entender até onde o meu hardware aguenta.
+
+`LLM local` `Gemma 4` `LM Studio` `llama.cpp` `OpenClaw` `n8n self-hosted`
+
 ---
 
 ## Como eu trabalho
@@ -76,6 +82,7 @@ Ambiente Microsoft corporativo montado do zero no Hyper-V em 10 labs, automatiza
 | ↩️ **Mudança segura** | Toda alteração tem plano de rollback e documentação para quem assumir depois. |
 | 🔍 **Causa raiz** | Chamado fecha quando o problema é resolvido na origem, não quando o sintoma some. |
 | ✅ **Evidência** | Nos labs, cada etapa concluída tem registro: print, log ou saída de comando. |
+| 🤖 **IA como apoio** | Uso assistentes de IA para acelerar código e documentação. Arquitetura, testes e validação ficam comigo. |
 
 ---
 
@@ -91,13 +98,17 @@ Ambiente Microsoft corporativo montado do zero no Hyper-V em 10 labs, automatiza
 | **Telecom** | SIP e VoIP, diagnóstico de qualidade de voz |
 | **Nuvem** | Google Cloud: VPC, Compute Engine, Cloud Storage, Cloud Run, IAM, Monitoring |
 | **Automação** | PowerShell, Terraform, JavaScript (Node.js), Bash, Python, Docker e GitHub Actions |
+| **IA aplicada** | LLM local (Gemma 4 no LM Studio, llama.cpp), agente OpenClaw, n8n self-hosted |
 
 ---
 
 ## Estudando agora
 
-- Fortinet **NSE 4 – FortiOS Administrator**
 - Microsoft Applied Skills **Defend against cyberthreats with Microsoft Defender XDR**
+- Segurança: **SC-900**, **SC-200 (Security Operations Analyst)** e **CompTIA Security+**
+- Fortinet **NSE 4 – FortiOS Administrator**
+- Oracle **OCI Foundations Associate**: curso concluído, falta a prova
+- IA: **Azure AI Fundamentals (AI-901)**, depois **AI-103 (Azure AI Apps and Agents Developer)**
 - Google Cloud **Associate Cloud Engineer (ACE)** e **ITIL 4 Foundation**
 - Auditoria no Windows Server: sincronização de horário, política de auditoria e revisão de acessos
 - Execução dos labs Microsoft no Hyper-V, com as evidências de cada um

@@ -65,6 +65,12 @@ A corporate Microsoft environment built from scratch on Hyper-V across 10 labs, 
 
 `VPC` `Private VM via IAP` `Remote state` `Alerts and budget` `Cloud Run` `Keyless CI` `Cloud NAT`
 
+### 🤖 Local AI lab
+
+An open-weights LLM (Gemma 4) running offline on my own computer through LM Studio, wired to the OpenClaw agent, which reads files, runs commands and automates tasks. I also tried larger models with llama.cpp to see where my hardware tops out.
+
+`Local LLM` `Gemma 4` `LM Studio` `llama.cpp` `OpenClaw` `Self-hosted n8n`
+
 ---
 
 ## How I work
@@ -76,6 +82,7 @@ A corporate Microsoft environment built from scratch on Hyper-V across 10 labs, 
 | ↩️ **Safe changes** | Every change has a rollback plan and documentation for whoever takes over. |
 | 🔍 **Root cause** | A ticket closes when the problem is fixed at the source, not when the symptom goes away. |
 | ✅ **Evidence** | In my labs, every completed step is recorded: screenshot, log or command output. |
+| 🤖 **AI as a helper** | I use AI assistants to speed up code and docs. Architecture, testing and validation stay with me. |
 
 ---
 
@@ -91,13 +98,17 @@ A corporate Microsoft environment built from scratch on Hyper-V across 10 labs, 
 | **Telecom** | SIP and VoIP, voice quality troubleshooting |
 | **Cloud** | Google Cloud: VPC, Compute Engine, Cloud Storage, Cloud Run, IAM, Monitoring |
 | **Automation** | PowerShell, Terraform, JavaScript (Node.js), Bash, Python, Docker and GitHub Actions |
+| **Applied AI** | Local LLM (Gemma 4 on LM Studio, llama.cpp), OpenClaw agent, self-hosted n8n |
 
 ---
 
 ## Currently learning
 
-- Fortinet **NSE 4 – FortiOS Administrator**
 - Microsoft Applied Skills **Defend against cyberthreats with Microsoft Defender XDR**
+- Security: **SC-900**, **SC-200 (Security Operations Analyst)** and **CompTIA Security+**
+- Fortinet **NSE 4 – FortiOS Administrator**
+- Oracle **OCI Foundations Associate**: course done, exam next
+- AI: **Azure AI Fundamentals (AI-901)**, then **AI-103 (Azure AI Apps and Agents Developer)**
 - Google Cloud **Associate Cloud Engineer (ACE)** and **ITIL 4 Foundation**
 - Windows Server auditing: time sync, audit policy and access reviews
 - Running the Microsoft labs on Hyper-V and recording the evidence for each one
