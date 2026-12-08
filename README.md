@@ -2,34 +2,44 @@
 
 **Analista de Infraestrutura e Segurança** · Redes e Telecom · Active Directory · SIEM e Fortinet · Google Cloud · IA aplicada
 
+**Mantenho redes e telefonia funcionando e crio as ferramentas que o NOC usa no dia a dia.**
+
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-matheus--s--ti-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/matheus-s-ti)
 [![Credly](https://img.shields.io/badge/Credly-certificações-FF6B00?style=flat-square&logo=credly&logoColor=white)](https://www.credly.com/users/matheus-silva.9791122a)
 [![E-mail](https://img.shields.io/badge/E--mail-contato-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:matheus.silva.gcp@gmail.com)
 [![English](https://img.shields.io/badge/README-English-555555?style=flat-square)](README.en.md)
 
-Trabalho com TI desde 2014. Hoje sou analista N2 em uma operadora de telecom: atendo cerca de 500 chamados por mês e criei as ferramentas que o NOC usa no dia a dia.
+Em TI desde 2014. Hoje sou analista N2 em uma operadora de telecom, com cerca de 500 chamados por mês. Foco de carreira: **segurança (SOC / Blue Team) e infraestrutura**.
+
+## Investigação em destaque
+
+**[Caso 001: conta administradora criada fora de mudança](https://github.com/matheuslab-bit/soc-blue-team-labs/tree/main/cases/001-privileged-local-account)**
+
+Uma conta local foi criada e promovida a administradora; minutos depois, a mesma máquina tentou força bruta em SSH contra outro servidor. Detectei as duas etapas no Wazuh com uma regra própria, liguei tudo à mesma sessão pelo `logonId` e fechei com remediação confirmada, linha do tempo e mapeamento MITRE ATT&CK.
+
+<sub>Laboratório isolado com dados sintéticos. O relatório completo está no link.</sub>
 
 ## Projetos em produção
 
-| Projeto | O que resolve | Tecnologias |
+| Projeto | O que faz | O que demonstra |
 | --- | --- | --- |
-| **Alertas do NOC no WhatsApp** | Avisa a equipe na hora quando uma interconexão cai, sem alertas repetidos | Grafana, Python, Docker, Evolution API |
-| **Base de conhecimento e analisador de logs** | Reúne casos e procedimentos e separa o que o log mostra do que é hipótese | Python, SQLite, 76 testes automatizados |
-| **NOC Phone** | Testa chamadas e qualidade de áudio sem captura manual de pacotes | C++17, Qt 6, PJSIP |
-| **Servidor das automações** | Hospeda as ferramentas acima, fechado para a internet | Debian 12, Docker, firewall, SSH |
+| **Alertas do NOC no WhatsApp**<br><sub>Grafana · Python · Docker · Evolution API</sub> | Avisa a equipe na hora quando uma interconexão cai, sem alertas repetidos | Monitoramento, integração por webhook e automação |
+| **Base de conhecimento e analisador de logs**<br><sub>Python · SQLite · 76 testes</sub> | Reúne casos e procedimentos e separa o que o log mostra do que é hipótese | Desenvolvimento com testes e análise de logs |
+| **NOC Phone**<br><sub>C++17 · Qt 6 · PJSIP</sub> | Testa chamadas e qualidade de áudio sem captura manual de pacotes | Troubleshooting de rede e aplicação desktop |
+| **Servidor das automações**<br><sub>Debian 12 · Docker · firewall · SSH</sub> | Hospeda as ferramentas acima, fechado para a internet | Administração Linux e hardening |
 
 <sub>Código interno da empresa, por isso não está publicado.</sub>
 
 ## Laboratórios
 
-| Repositório | O que tem | Tecnologias |
+| Repositório | O que tem | O que demonstra |
 | --- | --- | --- |
-| [soc-blue-team-labs](https://github.com/matheuslab-bit/soc-blue-team-labs) | SOC em miniatura: detecção, investigação e relatório de incidente | Wazuh, Sysmon, MITRE ATT&CK |
-| [microsoft-infra-labs](https://github.com/matheuslab-bit/microsoft-infra-labs) | Ambiente Microsoft corporativo em 10 labs, automatizado | Active Directory, GPO, PowerShell, FortiGate, Zabbix |
-| [google-cloud-portfolio](https://github.com/matheuslab-bit/google-cloud-portfolio) | 7 labs de nuvem com infraestrutura como código | Terraform, VPC, IAP, Cloud Run |
-| IA local | LLM rodando offline no meu computador, ligado a um agente que executa tarefas | LM Studio, Gemma 4, OpenClaw |
+| **[soc-blue-team-labs](https://github.com/matheuslab-bit/soc-blue-team-labs)**<br><sub>Wazuh · Sysmon · MITRE ATT&CK</sub> | SOC em miniatura com regras próprias e relatórios de incidente | Detecção, investigação e documentação |
+| **[microsoft-infra-labs](https://github.com/matheuslab-bit/microsoft-infra-labs)**<br><sub>AD · GPO · PowerShell · FortiGate · Zabbix</sub> | Ambiente Microsoft corporativo em 10 labs, automatizado | Administração Windows e automação |
+| **[google-cloud-portfolio](https://github.com/matheuslab-bit/google-cloud-portfolio)**<br><sub>Terraform · VPC · IAP · Cloud Run</sub> | 7 labs de nuvem com infraestrutura como código | Nuvem com acesso seguro e CI sem chave |
+| **IA local**<br><sub>LM Studio · Gemma 4 · OpenClaw</sub> | LLM rodando offline, ligado a um agente que executa tarefas | IA aplicada sem depender de nuvem |
 
-<sub>Uso assistentes de IA como apoio no código. Arquitetura, testes e validação são meus.</sub>
+<sub>Uso IA como ferramenta: as decisões de arquitetura são minhas, a execução é assistida por IA e toda mudança passa pela minha revisão.</sub>
 
 ## Certificações
 

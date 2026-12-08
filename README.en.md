@@ -2,34 +2,44 @@
 
 **Infrastructure and Security Analyst** · Networking and Telecom · Active Directory · SIEM and Fortinet · Google Cloud · Applied AI
 
+**I keep networks and phone systems running and build the tools the NOC uses every day.**
+
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-matheus--s--ti-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/matheus-s-ti)
 [![Credly](https://img.shields.io/badge/Credly-certifications-FF6B00?style=flat-square&logo=credly&logoColor=white)](https://www.credly.com/users/matheus-silva.9791122a)
 [![Email](https://img.shields.io/badge/Email-contact-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:matheus.silva.gcp@gmail.com)
 [![Português](https://img.shields.io/badge/README-Português-555555?style=flat-square)](README.md)
 
-I have worked in IT since 2014. Today I am a Tier 2 analyst at a telecom carrier: I handle about 500 tickets a month and built the tools the NOC uses every day.
+In IT since 2014. Today I am a Tier 2 analyst at a telecom carrier, handling about 500 tickets a month. Career focus: **security (SOC / Blue Team) and infrastructure**.
+
+## Featured investigation
+
+**[Case 001: admin account created outside change control](https://github.com/matheuslab-bit/soc-blue-team-labs/tree/main/cases/001-privileged-local-account)**
+
+A local account was created and promoted to administrator; minutes later, the same machine tried an SSH brute force against another server. I caught both stages in Wazuh with a custom rule, tied everything to the same session through its `logonId`, and closed the case with confirmed remediation, a timeline and MITRE ATT&CK mapping.
+
+<sub>Isolated lab with synthetic data. The full report (in Portuguese) is at the link.</sub>
 
 ## Production projects
 
-| Project | What it solves | Stack |
+| Project | What it does | What it shows |
 | --- | --- | --- |
-| **NOC alerts on WhatsApp** | Tells the team right away when an interconnection goes down, with no duplicate alerts | Grafana, Python, Docker, Evolution API |
-| **Knowledge base and log analyzer** | Keeps cases and procedures in one place and separates what the log shows from guesses | Python, SQLite, 76 automated tests |
-| **NOC Phone** | Tests calls and audio quality without manual packet captures | C++17, Qt 6, PJSIP |
-| **Automation server** | Hosts the tools above, closed to the internet | Debian 12, Docker, firewall, SSH |
+| **NOC alerts on WhatsApp**<br><sub>Grafana · Python · Docker · Evolution API</sub> | Tells the team right away when an interconnection goes down, with no duplicate alerts | Monitoring, webhook integration and automation |
+| **Knowledge base and log analyzer**<br><sub>Python · SQLite · 76 tests</sub> | Keeps cases and procedures in one place and separates what the log shows from guesses | Tested development and log analysis |
+| **NOC Phone**<br><sub>C++17 · Qt 6 · PJSIP</sub> | Tests calls and audio quality without manual packet captures | Network troubleshooting and desktop development |
+| **Automation server**<br><sub>Debian 12 · Docker · firewall · SSH</sub> | Hosts the tools above, closed to the internet | Linux administration and hardening |
 
 <sub>Internal company code, so it is not published.</sub>
 
 ## Labs
 
-| Repository | What is inside | Stack |
+| Repository | What is inside | What it shows |
 | --- | --- | --- |
-| [soc-blue-team-labs](https://github.com/matheuslab-bit/soc-blue-team-labs) | A miniature SOC: detection, investigation and incident reports | Wazuh, Sysmon, MITRE ATT&CK |
-| [microsoft-infra-labs](https://github.com/matheuslab-bit/microsoft-infra-labs) | A corporate Microsoft environment in 10 labs, automated | Active Directory, Group Policy, PowerShell, FortiGate, Zabbix |
-| [google-cloud-portfolio](https://github.com/matheuslab-bit/google-cloud-portfolio) | 7 cloud labs built as infrastructure as code | Terraform, VPC, IAP, Cloud Run |
-| Local AI | An LLM running offline on my computer, wired to an agent that gets tasks done | LM Studio, Gemma 4, OpenClaw |
+| **[soc-blue-team-labs](https://github.com/matheuslab-bit/soc-blue-team-labs)**<br><sub>Wazuh · Sysmon · MITRE ATT&CK</sub> | A miniature SOC with custom rules and incident reports | Detection, investigation and documentation |
+| **[microsoft-infra-labs](https://github.com/matheuslab-bit/microsoft-infra-labs)**<br><sub>AD · Group Policy · PowerShell · FortiGate · Zabbix</sub> | A corporate Microsoft environment in 10 labs, automated | Windows administration and automation |
+| **[google-cloud-portfolio](https://github.com/matheuslab-bit/google-cloud-portfolio)**<br><sub>Terraform · VPC · IAP · Cloud Run</sub> | 7 cloud labs built as infrastructure as code | Secure cloud access and keyless CI |
+| **Local AI**<br><sub>LM Studio · Gemma 4 · OpenClaw</sub> | An LLM running offline, wired to an agent that gets tasks done | Applied AI without depending on the cloud |
 
-<sub>I use AI assistants to help with code. Architecture, testing and validation are mine.</sub>
+<sub>I use AI as a tool: architecture decisions are mine, execution is AI-assisted, and every change goes through my review.</sub>
 
 ## Certifications
 
