@@ -1,6 +1,6 @@
 # Matheus Silva
 
-**Analista de Infraestrutura e Segurança** · Redes e Telecom · Active Directory · SIEM e Fortinet · Google Cloud · IA aplicada
+**Analista de Infraestrutura e Segurança** · Redes e Telecom · Active Directory · SIEM e Fortinet · Nuvem · IA aplicada
 
 **Mantenho redes e telefonia funcionando e crio as ferramentas que o NOC usa no dia a dia.**
 
@@ -10,14 +10,6 @@
 [![English](https://img.shields.io/badge/README-English-555555?style=flat-square)](README.en.md)
 
 Em TI desde 2014. Hoje sou analista N2 em uma operadora de telecom, com cerca de 500 chamados por mês. Foco de carreira: **segurança (SOC / Blue Team) e infraestrutura**.
-
-## Investigação em destaque
-
-**[Caso 001: conta administradora criada fora de mudança](https://github.com/matheuslab-bit/soc-blue-team-labs/tree/main/cases/001-privileged-local-account)**
-
-Uma conta local foi criada e promovida a administradora; minutos depois, a mesma máquina tentou força bruta em SSH contra outro servidor. Detectei as duas etapas no Wazuh com uma regra própria, liguei tudo à mesma sessão pelo `logonId` e fechei com remediação confirmada, linha do tempo e mapeamento MITRE ATT&CK.
-
-<sub>Laboratório isolado com dados sintéticos. O relatório completo está no link.</sub>
 
 ## Projetos em produção
 
@@ -40,6 +32,15 @@ Uma conta local foi criada e promovida a administradora; minutos depois, a mesma
 | **IA local**<br><sub>LM Studio · Gemma 4 · OpenClaw</sub> | LLM rodando offline, ligado a um agente que executa tarefas | IA aplicada sem depender de nuvem |
 
 <sub>Uso IA como ferramenta: as decisões de arquitetura são minhas, a execução é assistida por IA e toda mudança passa pela minha revisão.</sub>
+
+## Nuvem
+
+| Plataforma | O que já fiz | Situação |
+| --- | --- | --- |
+| **Google Cloud** | 7 labs com Terraform: VPC, VM sem IP público via IAP, Cloud Run, Cloud NAT, alertas e orçamento, CI sem chave guardada ([portfólio](https://github.com/matheuslab-bit/google-cloud-portfolio)) | Prática |
+| **Microsoft Entra ID e Microsoft 365** | Identidade, acesso e grupos; laboratório de tenant com auditoria em PowerShell | Applied Skills conquistada |
+| **AWS** | Fundamentos de nuvem AWS: serviços, segurança, custos e infraestrutura global | Estudando a Cloud Practitioner |
+| **Oracle Cloud (OCI)** | Fundamentos de OCI | Curso concluído, prova a seguir |
 
 ## Certificações
 
@@ -64,7 +65,7 @@ Uma conta local foi criada e promovida a administradora; minutos depois, a mesma
 | Infraestrutura | Windows Server, Active Directory, GPO, Linux (Debian, Ubuntu), Hyper-V |
 | Redes e segurança | TCP/IP, VLAN, VPN, FortiGate, Wazuh (SIEM), Sysmon |
 | Monitoramento | Zabbix, PRTG, Grafana |
-| Nuvem | Google Cloud, Terraform |
+| Nuvem | Google Cloud (VPC, Compute Engine, Cloud Run, IAM, Cloud NAT, Monitoring), Terraform, Microsoft Entra ID, Microsoft 365 |
 | Automação | PowerShell, Python, Bash, JavaScript, Docker, GitHub Actions |
 
 ## Estudando agora

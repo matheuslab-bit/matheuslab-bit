@@ -1,6 +1,6 @@
 # Matheus Silva
 
-**Infrastructure and Security Analyst** · Networking and Telecom · Active Directory · SIEM and Fortinet · Google Cloud · Applied AI
+**Infrastructure and Security Analyst** · Networking and Telecom · Active Directory · SIEM and Fortinet · Cloud · Applied AI
 
 **I keep networks and phone systems running and build the tools the NOC uses every day.**
 
@@ -10,14 +10,6 @@
 [![Português](https://img.shields.io/badge/README-Português-555555?style=flat-square)](README.md)
 
 In IT since 2014. Today I am a Tier 2 analyst at a telecom carrier, handling about 500 tickets a month. Career focus: **security (SOC / Blue Team) and infrastructure**.
-
-## Featured investigation
-
-**[Case 001: admin account created outside change control](https://github.com/matheuslab-bit/soc-blue-team-labs/tree/main/cases/001-privileged-local-account)**
-
-A local account was created and promoted to administrator; minutes later, the same machine tried an SSH brute force against another server. I caught both stages in Wazuh with a custom rule, tied everything to the same session through its `logonId`, and closed the case with confirmed remediation, a timeline and MITRE ATT&CK mapping.
-
-<sub>Isolated lab with synthetic data. The full report (in Portuguese) is at the link.</sub>
 
 ## Production projects
 
@@ -40,6 +32,15 @@ A local account was created and promoted to administrator; minutes later, the sa
 | **Local AI**<br><sub>LM Studio · Gemma 4 · OpenClaw</sub> | An LLM running offline, wired to an agent that gets tasks done | Applied AI without depending on the cloud |
 
 <sub>I use AI as a tool: architecture decisions are mine, execution is AI-assisted, and every change goes through my review.</sub>
+
+## Cloud
+
+| Platform | What I have done | Status |
+| --- | --- | --- |
+| **Google Cloud** | 7 labs with Terraform: VPC, VM with no public IP via IAP, Cloud Run, Cloud NAT, alerts and budget, keyless CI ([portfolio](https://github.com/matheuslab-bit/google-cloud-portfolio)) | Hands-on |
+| **Microsoft Entra ID and Microsoft 365** | Identity, access and groups; a tenant lab with PowerShell auditing | Applied Skills earned |
+| **AWS** | AWS cloud fundamentals: services, security, pricing and global infrastructure | Studying for Cloud Practitioner |
+| **Oracle Cloud (OCI)** | OCI fundamentals | Course done, exam next |
 
 ## Certifications
 
@@ -64,7 +65,7 @@ A local account was created and promoted to administrator; minutes later, the sa
 | Infrastructure | Windows Server, Active Directory, Group Policy, Linux (Debian, Ubuntu), Hyper-V |
 | Networking and security | TCP/IP, VLAN, VPN, FortiGate, Wazuh (SIEM), Sysmon |
 | Monitoring | Zabbix, PRTG, Grafana |
-| Cloud | Google Cloud, Terraform |
+| Cloud | Google Cloud (VPC, Compute Engine, Cloud Run, IAM, Cloud NAT, Monitoring), Terraform, Microsoft Entra ID, Microsoft 365 |
 | Automation | PowerShell, Python, Bash, JavaScript, Docker, GitHub Actions |
 
 ## Currently learning
