@@ -1,15 +1,24 @@
 # Matheus Silva
 
-**Analista de Infraestrutura e Segurança** · Redes e Telecom · Active Directory · SIEM e Fortinet · Nuvem · IA aplicada
+**Analista de Infraestrutura e Segurança** · SOC e Blue Team · Wazuh (SIEM) · Detecção com MITRE ATT&CK · Active Directory · Fortinet · Nuvem
 
-**Mantenho redes e telefonia funcionando e crio as ferramentas que o NOC usa no dia a dia.**
+**Monto e opero um SOC em laboratório: telemetria de Windows e Linux no Wazuh, regras de detecção mapeadas no MITRE ATT&CK e cada caso investigado e fechado com relatório de incidente.**
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-matheus--s--ti-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/matheus-s-ti)
 [![Credly](https://img.shields.io/badge/Credly-certificações-FF6B00?style=flat-square&logo=credly&logoColor=white)](https://www.credly.com/users/matheus-silva.9791122a)
 [![E-mail](https://img.shields.io/badge/E--mail-contato-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:matheus.silva.gcp@gmail.com)
 [![English](https://img.shields.io/badge/README-English-555555?style=flat-square)](README.en.md)
 
-Em TI desde 2014. Hoje sou analista N2 em uma operadora de telecom, com cerca de 500 chamados por mês. Foco de carreira: **segurança (SOC / Blue Team) e infraestrutura**.
+Foco de carreira: **segurança (SOC / Blue Team) e infraestrutura**. Em TI desde 2014; hoje sou analista N2 em uma operadora de telecom, com cerca de 500 chamados por mês. Lá mantenho redes e telefonia funcionando e crio as ferramentas que o NOC usa no dia a dia.
+
+## Laboratórios
+
+| Repositório | O que tem | O que demonstra |
+| --- | --- | --- |
+| **[soc-blue-team-labs](https://github.com/matheuslab-bit/soc-blue-team-labs)**<br><sub>Wazuh 5.0 · Sysmon · KVM · MITRE ATT&CK</sub> | SOC em miniatura rodando em KVM com Wazuh 5.0, regras próprias e relatórios de incidente | Detecção, investigação e documentação |
+| **[microsoft-infra-labs](https://github.com/matheuslab-bit/microsoft-infra-labs)**<br><sub>AD · GPO · PowerShell · FortiGate · Zabbix</sub> | Ambiente Microsoft corporativo em 10 labs, automatizado | Administração Windows e automação |
+| **[google-cloud-portfolio](https://github.com/matheuslab-bit/google-cloud-portfolio)**<br><sub>Terraform · VPC · IAP · Cloud Run</sub> | 7 labs de nuvem com infraestrutura como código | Nuvem com acesso seguro e CI sem chave |
+| **IA local**<br><sub>LM Studio · Gemma 4 · OpenClaw</sub> | LLM rodando offline, ligado a um agente que executa tarefas | IA aplicada sem depender de nuvem |
 
 ## Projetos em produção
 
@@ -21,17 +30,6 @@ Em TI desde 2014. Hoje sou analista N2 em uma operadora de telecom, com cerca de
 | **Servidor das automações**<br><sub>Debian 12 · Docker · firewall · SSH</sub> | Hospeda as ferramentas acima, fechado para a internet | Administração Linux e hardening |
 
 <sub>Código interno da empresa, por isso não está publicado.</sub>
-
-## Laboratórios
-
-| Repositório | O que tem | O que demonstra |
-| --- | --- | --- |
-| **[soc-blue-team-labs](https://github.com/matheuslab-bit/soc-blue-team-labs)**<br><sub>Wazuh · Sysmon · MITRE ATT&CK</sub> | SOC em miniatura com regras próprias e relatórios de incidente | Detecção, investigação e documentação |
-| **[microsoft-infra-labs](https://github.com/matheuslab-bit/microsoft-infra-labs)**<br><sub>AD · GPO · PowerShell · FortiGate · Zabbix</sub> | Ambiente Microsoft corporativo em 10 labs, automatizado | Administração Windows e automação |
-| **[google-cloud-portfolio](https://github.com/matheuslab-bit/google-cloud-portfolio)**<br><sub>Terraform · VPC · IAP · Cloud Run</sub> | 7 labs de nuvem com infraestrutura como código | Nuvem com acesso seguro e CI sem chave |
-| **IA local**<br><sub>LM Studio · Gemma 4 · OpenClaw</sub> | LLM rodando offline, ligado a um agente que executa tarefas | IA aplicada sem depender de nuvem |
-
-<sub>Uso IA como ferramenta: as decisões de arquitetura são minhas, a execução é assistida por IA e toda mudança passa pela minha revisão.</sub>
 
 ## Nuvem
 
@@ -62,7 +60,7 @@ Em TI desde 2014. Hoje sou analista N2 em uma operadora de telecom, com cerca de
 
 | Área | Ferramentas |
 | --- | --- |
-| Infraestrutura | Windows Server, Active Directory, GPO, Linux (Debian, Ubuntu), Hyper-V |
+| Infraestrutura | Windows Server, Active Directory, GPO, Linux (Debian, Ubuntu), Hyper-V, KVM/libvirt |
 | Redes e segurança | TCP/IP, VLAN, VPN, FortiGate, Wazuh (SIEM), Sysmon |
 | Monitoramento | Zabbix, PRTG, Grafana |
 | Nuvem | Google Cloud (VPC, Compute Engine, Cloud Run, IAM, Cloud NAT, Monitoring), Terraform, Microsoft Entra ID, Microsoft 365 |
@@ -70,7 +68,7 @@ Em TI desde 2014. Hoje sou analista N2 em uma operadora de telecom, com cerca de
 
 ## Estudando agora
 
-Segurança: **SC-200**, **CompTIA Security+** e **Defender XDR** · Nuvem: **AWS Cloud Practitioner** · Redes: **Fortinet NSE 4** · IA: **AI-901**
+**SC-200** e **Defender XDR**
 
 ---
 

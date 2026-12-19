@@ -1,15 +1,24 @@
 # Matheus Silva
 
-**Infrastructure and Security Analyst** · Networking and Telecom · Active Directory · SIEM and Fortinet · Cloud · Applied AI
+**Infrastructure and Security Analyst** · SOC and Blue Team · Wazuh (SIEM) · Detection with MITRE ATT&CK · Active Directory · Fortinet · Cloud
 
-**I keep networks and phone systems running and build the tools the NOC uses every day.**
+**I run a SOC lab: Windows and Linux telemetry in Wazuh, detection rules mapped to MITRE ATT&CK, and every case investigated and closed with an incident report.**
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-matheus--s--ti-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/matheus-s-ti)
 [![Credly](https://img.shields.io/badge/Credly-certifications-FF6B00?style=flat-square&logo=credly&logoColor=white)](https://www.credly.com/users/matheus-silva.9791122a)
 [![Email](https://img.shields.io/badge/Email-contact-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:matheus.silva.gcp@gmail.com)
 [![Português](https://img.shields.io/badge/README-Português-555555?style=flat-square)](README.md)
 
-In IT since 2014. Today I am a Tier 2 analyst at a telecom carrier, handling about 500 tickets a month. Career focus: **security (SOC / Blue Team) and infrastructure**.
+Career focus: **security (SOC / Blue Team) and infrastructure**. In IT since 2014; today I am a Tier 2 analyst at a telecom carrier, handling about 500 tickets a month. There I keep networks and phone systems running and build the tools the NOC uses every day.
+
+## Labs
+
+| Repository | What is inside | What it shows |
+| --- | --- | --- |
+| **[soc-blue-team-labs](https://github.com/matheuslab-bit/soc-blue-team-labs)**<br><sub>Wazuh 5.0 · Sysmon · KVM · MITRE ATT&CK</sub> | A miniature SOC running on KVM with Wazuh 5.0, custom rules and incident reports | Detection, investigation and documentation |
+| **[microsoft-infra-labs](https://github.com/matheuslab-bit/microsoft-infra-labs)**<br><sub>AD · Group Policy · PowerShell · FortiGate · Zabbix</sub> | A corporate Microsoft environment in 10 labs, automated | Windows administration and automation |
+| **[google-cloud-portfolio](https://github.com/matheuslab-bit/google-cloud-portfolio)**<br><sub>Terraform · VPC · IAP · Cloud Run</sub> | 7 cloud labs built as infrastructure as code | Secure cloud access and keyless CI |
+| **Local AI**<br><sub>LM Studio · Gemma 4 · OpenClaw</sub> | An LLM running offline, wired to an agent that gets tasks done | Applied AI without depending on the cloud |
 
 ## Production projects
 
@@ -21,17 +30,6 @@ In IT since 2014. Today I am a Tier 2 analyst at a telecom carrier, handling abo
 | **Automation server**<br><sub>Debian 12 · Docker · firewall · SSH</sub> | Hosts the tools above, closed to the internet | Linux administration and hardening |
 
 <sub>Internal company code, so it is not published.</sub>
-
-## Labs
-
-| Repository | What is inside | What it shows |
-| --- | --- | --- |
-| **[soc-blue-team-labs](https://github.com/matheuslab-bit/soc-blue-team-labs)**<br><sub>Wazuh · Sysmon · MITRE ATT&CK</sub> | A miniature SOC with custom rules and incident reports | Detection, investigation and documentation |
-| **[microsoft-infra-labs](https://github.com/matheuslab-bit/microsoft-infra-labs)**<br><sub>AD · Group Policy · PowerShell · FortiGate · Zabbix</sub> | A corporate Microsoft environment in 10 labs, automated | Windows administration and automation |
-| **[google-cloud-portfolio](https://github.com/matheuslab-bit/google-cloud-portfolio)**<br><sub>Terraform · VPC · IAP · Cloud Run</sub> | 7 cloud labs built as infrastructure as code | Secure cloud access and keyless CI |
-| **Local AI**<br><sub>LM Studio · Gemma 4 · OpenClaw</sub> | An LLM running offline, wired to an agent that gets tasks done | Applied AI without depending on the cloud |
-
-<sub>I use AI as a tool: architecture decisions are mine, execution is AI-assisted, and every change goes through my review.</sub>
 
 ## Cloud
 
@@ -62,7 +60,7 @@ In IT since 2014. Today I am a Tier 2 analyst at a telecom carrier, handling abo
 
 | Area | Tools |
 | --- | --- |
-| Infrastructure | Windows Server, Active Directory, Group Policy, Linux (Debian, Ubuntu), Hyper-V |
+| Infrastructure | Windows Server, Active Directory, Group Policy, Linux (Debian, Ubuntu), Hyper-V, KVM/libvirt |
 | Networking and security | TCP/IP, VLAN, VPN, FortiGate, Wazuh (SIEM), Sysmon |
 | Monitoring | Zabbix, PRTG, Grafana |
 | Cloud | Google Cloud (VPC, Compute Engine, Cloud Run, IAM, Cloud NAT, Monitoring), Terraform, Microsoft Entra ID, Microsoft 365 |
@@ -70,7 +68,7 @@ In IT since 2014. Today I am a Tier 2 analyst at a telecom carrier, handling abo
 
 ## Currently learning
 
-Security: **SC-200**, **CompTIA Security+** and **Defender XDR** · Cloud: **AWS Cloud Practitioner** · Networking: **Fortinet NSE 4** · AI: **AI-901**
+**SC-200** and **Defender XDR**
 
 ---
 
