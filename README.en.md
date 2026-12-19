@@ -37,7 +37,7 @@ Career focus: **security (SOC / Blue Team) and infrastructure**. In IT since 201
 | --- | --- | --- |
 | **Google Cloud** | 7 labs with Terraform: VPC, VM with no public IP via IAP, Cloud Run, Cloud NAT, alerts and budget, keyless CI ([portfolio](https://github.com/matheuslab-bit/google-cloud-portfolio)) | Hands-on |
 | **Microsoft Entra ID and Microsoft 365** | Identity, access and groups; a tenant lab with PowerShell auditing | Applied Skills earned |
-| **AWS** | AWS cloud fundamentals: services, security, pricing and global infrastructure | Studying for Cloud Practitioner |
+| **AWS** | AWS cloud fundamentals: services, security, pricing and global infrastructure | Paused |
 | **Oracle Cloud (OCI)** | OCI fundamentals | Course done, exam next |
 
 ## Certifications

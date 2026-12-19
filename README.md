@@ -37,7 +37,7 @@ Foco de carreira: **segurança (SOC / Blue Team) e infraestrutura**. Em TI desde
 | --- | --- | --- |
 | **Google Cloud** | 7 labs com Terraform: VPC, VM sem IP público via IAP, Cloud Run, Cloud NAT, alertas e orçamento, CI sem chave guardada ([portfólio](https://github.com/matheuslab-bit/google-cloud-portfolio)) | Prática |
 | **Microsoft Entra ID e Microsoft 365** | Identidade, acesso e grupos; laboratório de tenant com auditoria em PowerShell | Applied Skills conquistada |
-| **AWS** | Fundamentos de nuvem AWS: serviços, segurança, custos e infraestrutura global | Estudando a Cloud Practitioner |
+| **AWS** | Fundamentos de nuvem AWS: serviços, segurança, custos e infraestrutura global | Pausada |
 | **Oracle Cloud (OCI)** | Fundamentos de OCI | Curso concluído, prova a seguir |
 
 ## Certificações
